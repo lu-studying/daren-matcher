@@ -8,7 +8,7 @@ LLM_MODEL = "deepseek-v4.1-flash-1017"          # 解析/重排用，便宜且�
 #   "generation" + qwen-plus
 #   "multimodal" + deepseek-v4.1-flash-1017（同一模型名走 generation 会报 url error）
 LLM_API = "multimodal"
-EMBED_MODEL = "qwen3.7-text-embedding-flash"
+EMBED_MODEL = "qwen3.72-text-embedding-flash"
 EMBED_DIM = 1024
 EMBED_BATCH = 10                  # 单次请求的文本条数上限，换 EMBED_MODEL 时需按该模型的限制核对
 
